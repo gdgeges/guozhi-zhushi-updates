@@ -1,1 +1,20 @@
-{"versionCode": 22, "versionName": "0.22", "apkUrl": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "apkMirrors": ["https://gh-proxy.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://gh-proxy.org/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://ghproxy.io/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://ghproxy.xyz/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://ghproxy.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://ghproxy.vip/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://ghproxy.net/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://gh.llkk.cc/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://ghfast.top/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://mirror.ghproxy.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://hub.gitmirror.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk", "https://gitclone.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.22/wanjiadenghuo-v0.22.apk"], "changelog": "更新下载加多条镜像线路自动切换断点续传，失败自动重试不进死胡同；下载弹窗显示进度，下载完弹窗点「安装」一键安装，安装完成前弹窗不关闭。"}
+{
+ "versionCode": 25,
+ "versionName": "0.25",
+ "apkUrl": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+ "apkMirrors": [
+  "https://gh-proxy.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://gh-proxy.org/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://ghproxy.io/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://ghproxy.xyz/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://ghproxy.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://ghproxy.vip/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://ghproxy.net/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://gh.llkk.cc/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://ghfast.top/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://mirror.ghproxy.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://hub.gitmirror.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk",
+  "https://gitclone.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.25/wanjiadenghuo-v0.25.apk"
+ ],
+ "changelog": "v0.25 Unity重做版：修复主菜单大面积紫红（材质丢失）、演示城市正常显示；启动流程 Unity开屏→YWGS游戏工作室→万家灯火标题→主菜单；模组系统上线（官方模组库10个模组：无限金钱/白昼常驻/全图解锁/天灾降临/快速建造/永夜灯火/四季如春/市民倍增/零维护/自由镜头，下载→已下载→安装到存档）；设置页可滚动（画质三档/音乐音效开关与音量/检查更新）；主菜单加检查更新；自制民乐5首轮播；地图预览重做（山影/林地/农田/水深）；分区、红绿灯编辑、自动立交、地下视图；建筑81种真模型卡片；清图小眼睛、退出确认、保存logo闪烁；菜单/模组/设置/地图列表拖动滚动防误触。"
+}
