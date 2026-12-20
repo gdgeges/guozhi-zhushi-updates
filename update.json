@@ -1,1 +1,6 @@
-{"versionCode": 19, "versionName": "0.19", "apkUrl": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.19/wanjiadenghuo-v0.19.apk", "changelog": "修复地形一半纯黑（地形改自带光照不依赖法线/阴影）；树不再长在路上；换CC0真实模型：轿车/SUV/出租/警车/货车/高铁/树木；建筑选择大面板+真实模型缩略图卡片。"}
+{
+  "versionCode": 20,
+  "versionName": "0.20",
+  "apkUrl": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.20/wanjiadenghuo-v0.20.apk",
+  "changelog": "公交车、飞机、货船、轮渡换开源真模型；住宅商业工业低层建筑和学校医院等服务建筑换开源模型；更新弹窗放大，下载显示进度百分比和速度可取消；发现新版本必须更新才能继续游戏；版本号显示修正。"
+}
