@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "6.0",
-  "apkUrl": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v6/wanjiadenghuo-v6.apk",
-  "changelog": "新图标（书法金字）；修复菜单/模组/建城页滑动与主菜单背景（楼在水里）；昼夜交替默认开启、灾害默认关闭（天灾降临模组开启）；返回按钮统一右上角；新增退出游戏；保存时右下角logo闪烁；七张地图地形光影与山城台地升级。"
+  "versionCode": 7,
+  "versionName": "7.0",
+  "apkUrl": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v7/wanjiadenghuo-v7.apk",
+  "changelog": "修复设置滑杆拖不动、按钮点不动、页面滑动卡顿；检查更新加多线路镜像，主菜单和设置里都能点检查更新，连不上会明确提示。"
 }
