@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v8/wanjiadenghuo-v8.apk","changelog":"修复联网权限缺失导致检查更新一直失败（补 INTERNET 权限）；修复地形一半纯黑（关闭方向光阴影）；更新线路 gh-proxy 优先。","versionCode":8,"versionName":"8.0"}
+{"versionCode": 19, "versionName": "0.19", "apkUrl": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.19/wanjiadenghuo-v0.19.apk", "changelog": "修复地形一半纯黑（地形改自带光照不依赖法线/阴影）；树不再长在路上；换CC0真实模型：轿车/SUV/出租/警车/货车/高铁/树木；建筑选择大面板+真实模型缩略图卡片。"}
