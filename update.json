@@ -1,6 +1,1 @@
-{
-  "versionCode": 7,
-  "versionName": "7.0",
-  "apkUrl": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v7/wanjiadenghuo-v7.apk",
-  "changelog": "修复设置滑杆拖不动、按钮点不动、页面滑动卡顿；检查更新加多线路镜像，主菜单和设置里都能点检查更新，连不上会明确提示。"
-}
+{"apkUrl":"https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v8/wanjiadenghuo-v8.apk","changelog":"修复联网权限缺失导致检查更新一直失败（补 INTERNET 权限）；修复地形一半纯黑（关闭方向光阴影）；更新线路 gh-proxy 优先。","versionCode":8,"versionName":"8.0"}
