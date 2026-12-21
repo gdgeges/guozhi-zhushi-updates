@@ -1,0 +1,33 @@
+{
+ "versionCode": 2800,
+ "versionName": "0.18",
+ "apkUrl": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+ "apkSize": 28684982,
+ "apkSha256": "a007f0c5c66bff0e763c131e360f1d05fbe97648584002f19171d3016b651eb7",
+ "apkMirrors": [
+  "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+  "https://gh-proxy.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+  "https://gh-proxy.org/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+  "https://ghproxy.io/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+  "https://ghproxy.xyz/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+  "https://ghproxy.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+  "https://ghproxy.vip/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+  "https://ghproxy.net/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+  "https://ghfast.top/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+  "https://mirror.ghproxy.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk",
+  "https://hub.gitmirror.com/https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.18/hengxing-v0.18-2800.apk"
+ ],
+ "changelog": "《恒星熔炉》首版：采矿、熔炼、组装、研究、电磁弹射太阳帆，凑满戴森环。",
+ "buildId": "20261221-018-dyson2800",
+ "hotpatchId": "20261221-hot1",
+ "hotpatchNotes": "检测到更新。",
+ "hotpatchMinVersionCode": 2603,
+ "hotpatchFiles": [
+  {
+   "path": "config.json",
+   "url": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.16/hotpatch-config.json",
+   "sha256": "641e4a2e6af95830aa5bfda8393685a1761e9934471685c4ca9f22a982296d42",
+   "size": 56
+  }
+ ]
+}
