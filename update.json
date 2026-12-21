@@ -39,10 +39,10 @@
  ],
  "changelog": "《国之柱石》热更新验证版：新名字新图标，之后更新不用重装。",
  "buildId": "20261221-019-guozhi2900",
- "hotpatchId": "20261221-guozhi-shell2", 
+ "hotpatchId": "20261221-guozhi-shell5", 
 "hotpatchNotes": "请下载必要资源后继续",
 "hotpatchMinVersionCode": 2900,
 "hotpatchFiles": [
-{"path": "code/Hotfix.dll", "url": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.19/hotfix-20261221-shell2.dll", "sha256": "68c4e46ca3e83f2756b60be759ac98767407f60830bcba25240d540080b67d9f", "size": 54272}
+{"path": "code/Hotfix.dll", "url": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.19/hotfix-20261221-shell5.dll", "sha256": "87b54cb3b753e2f29031198d5ec75990edc432434df6df2ad24e0845a83f0681", "size": 58368}, {"path": "title_map.png", "url": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.19/title-map-shell4.png", "sha256": "221df34e24bc64850a1e27e738331828fba6c1ae77cc3d3092911fada674e68c", "size": 484302}, {"path": "title_text.png", "url": "https://github.com/gdgeges/wanjiadenghuo-updates/releases/download/v0.19/title-text-shell4.png", "sha256": "3b5671fac2e942d0f1341b985d249c16be33c6a7849c3e190bf38059d2155151", "size": 93119}
 ]
 }
