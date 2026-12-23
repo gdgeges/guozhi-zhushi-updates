@@ -1,21 +1,21 @@
 {
- "versionCode": 3018,
- "versionName": "0.27",
- "buildId": "20261223-027-guozhi3018",
- "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
+ "versionCode": 3019,
+ "versionName": "0.28",
+ "buildId": "20261223-028-guozhi3019",
+ "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.28/guozhi-v0.28-3019.apk",
  "apkMirrors": [
-  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
-  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
-  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
-  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
-  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
-  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk"
+  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.28/guozhi-v0.28-3019.apk",
+  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.28/guozhi-v0.28-3019.apk",
+  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.28/guozhi-v0.28-3019.apk",
+  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.28/guozhi-v0.28-3019.apk",
+  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.28/guozhi-v0.28-3019.apk",
+  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.28/guozhi-v0.28-3019.apk"
  ],
- "apkSize": 167087818,
- "apkSha256": "7c3400bd697e55c8138032267ff6ff8506107a821f7023ba99bb98ebc728fa89",
- "changelog": "整包更新 v0.27：全部内容内置，落后几版一次补齐。\n打下敌国省份，版图就变大：占领的省份在地图上变成我国颜色斜纹，边境线跟着新版图走；和平会议割让省份后，边境永久移动，省份实色归我国。\n丢掉省份版图就缩小：敌军攻占我国边境省份时，地图上那块变敌国颜色斜纹，新闻写明丢了哪个省；白和恢复战前边界。\n敌军部队看得见：红色敌军图标就在前线正面抵抗，占领一省他们退到下一省继续打，还会派增援；敌军会发动反攻夺回被占省份，地图上红圈标出反攻目标，守不住省份会被夺回去。",
- "hotpatchId": "20261223-guozhi-shell29",
+ "apkSize": 167104202,
+ "apkSha256": "e0c81f8216e9903278f7b8596a1a04f5845061b61d466da0ebebed4037b1719d",
+ "changelog": "整包更新 v0.28：全部内容内置，落后几版一次补齐。\n修面板重叠：点国家弹出的面板和地图模式面板不再互相压住，按钮不再错位到面板外面；外交行动面板、军事部队面板、战报弹窗同样修好。\n国家名字全部换成全名：中华人民共和国、美利坚合众国、俄罗斯联邦、德意志联邦共和国……195个国家在地图、顶栏、选国家、外交、新闻里都是全名，旧存档里的简称打开就自动换成全名。\n删掉各页面多余的说明文字，只留数据和按钮。",
+ "hotpatchId": "20261223-guozhi-shell30",
  "hotpatchFiles": [],
- "hotpatchMinVersionCode": 3018,
+ "hotpatchMinVersionCode": 3019,
  "hotpatchNotes": ""
 }
