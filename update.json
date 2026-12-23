@@ -1,21 +1,21 @@
 {
- "versionCode": 3021,
- "versionName": "0.30",
- "buildId": "20261223-030-guozhi3021",
- "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
+ "versionCode": 3022,
+ "versionName": "0.31",
+ "buildId": "20261223-031-guozhi3022",
+ "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
  "apkMirrors": [
-  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
-  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
-  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
-  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
-  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
-  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk"
+  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
+  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
+  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
+  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
+  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
+  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk"
  ],
- "apkSize": 167112394,
- "apkSha256": "5b4c94300d9ed40570ffb3e84a6c7cc8c1e7a7f2c5aed8ad4ecee6680d86eb01",
- "changelog": "整包更新 v0.30：全部内容内置，落后几版一次补齐。\n修选国家页刚进去地图发灰、头像黑框和卡顿：同一张图不再重复解码多次，选国家地图不再叠7680大图，进页面前提前加载好。拖动地图不再误选国家，点选松手才生效。密码再输一次可把中华人民共和国锁回去。各国领导人按总统、首相、国王等称谓显示。地图能拉得更近，缩小到全图为止，不再露出地球外面。",
- "hotpatchId": "20261223-guozhi-shell32",
+ "apkSize": 167116490,
+ "apkSha256": "0d30a90f1d4ffefde1d5547c543c621d8d092dbae44a9bc5f03675c3bcf0edd6",
+ "changelog": "整包更新 v0.31：全部内容内置，落后几版一次补齐。\n地图模式蓝按钮挪到左侧黄色标题处，点开向右展开选地图，黄色重复标题去掉；左侧开关归成一组加宽两列，不容易点错；右下角总览按钮去掉。地图下移一点全露，顶栏半透明。全部地图模式优化：切换不再卡，缩放不再白闪。部队在本国境内，模型只在极近显示，标记锚定不乱跳，移动平滑不瞬移。左侧导航按使用频率重排。各国AI之间会打仗、贸易、搞内政。密码防爆破加固。",
+ "hotpatchId": "20261223-guozhi-shell33",
  "hotpatchFiles": [],
- "hotpatchMinVersionCode": 3021,
+ "hotpatchMinVersionCode": 3022,
  "hotpatchNotes": ""
 }
