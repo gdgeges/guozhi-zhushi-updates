@@ -1,21 +1,21 @@
 {
- "versionCode": 3020,
- "versionName": "0.29",
- "buildId": "20261223-029-guozhi3020",
- "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.29/guozhi-v0.29-3020.apk",
+ "versionCode": 3021,
+ "versionName": "0.30",
+ "buildId": "20261223-030-guozhi3021",
+ "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
  "apkMirrors": [
-  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.29/guozhi-v0.29-3020.apk",
-  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.29/guozhi-v0.29-3020.apk",
-  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.29/guozhi-v0.29-3020.apk",
-  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.29/guozhi-v0.29-3020.apk",
-  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.29/guozhi-v0.29-3020.apk",
-  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.29/guozhi-v0.29-3020.apk"
+  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
+  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
+  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
+  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
+  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk",
+  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.30/guozhi-v0.30-3021.apk"
  ],
- "apkSize": 167108298,
- "apkSha256": "a94219bd76b224f3abfc4b9057ab001795dc819dc056f60c36acf275e515ec9e",
- "changelog": "整包更新 v0.29：全部内容内置，落后几版一次补齐。\n性能优化：修卡顿。时间流动时不再每过一天就把整个页面推倒重建，只更新日期和顶部数字，月底结算才整页刷新；外交、省份、战争三个长列表只建看得见的行，滑动时再补；地图拖动松手不再整页重建，地图和选国家地图单独成层，拖动时不牵连整个界面；单位动画和提示条不再每帧刷新整个画面。玩法和画面不变。解锁后只提示“中华人民共和国已解锁”，不再显示其他功能面板。",
- "hotpatchId": "20261223-guozhi-shell31",
+ "apkSize": 167112394,
+ "apkSha256": "5b4c94300d9ed40570ffb3e84a6c7cc8c1e7a7f2c5aed8ad4ecee6680d86eb01",
+ "changelog": "整包更新 v0.30：全部内容内置，落后几版一次补齐。\n修选国家页刚进去地图发灰、头像黑框和卡顿：同一张图不再重复解码多次，选国家地图不再叠7680大图，进页面前提前加载好。拖动地图不再误选国家，点选松手才生效。密码再输一次可把中华人民共和国锁回去。各国领导人按总统、首相、国王等称谓显示。地图能拉得更近，缩小到全图为止，不再露出地球外面。",
+ "hotpatchId": "20261223-guozhi-shell32",
  "hotpatchFiles": [],
- "hotpatchMinVersionCode": 3020,
+ "hotpatchMinVersionCode": 3021,
  "hotpatchNotes": ""
 }
