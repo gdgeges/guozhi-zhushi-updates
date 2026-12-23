@@ -1,21 +1,21 @@
 {
- "versionCode": 3017,
- "versionName": "0.26",
- "buildId": "20261223-026-guozhi3017-fix2",
- "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3017-fix2.apk",
+ "versionCode": 3018,
+ "versionName": "0.27",
+ "buildId": "20261223-027-guozhi3018",
+ "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
  "apkMirrors": [
-  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3017-fix2.apk",
-  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3017-fix2.apk",
-  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3017-fix2.apk",
-  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3017-fix2.apk",
-  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3017-fix2.apk",
-  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3017-fix2.apk"
+  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
+  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
+  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
+  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
+  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk",
+  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.27/guozhi-v0.27-3018.apk"
  ],
- "apkSize": 166219389,
- "apkSha256": "5b17b04a1091925d5cb23e3991267903b37034883d84d5c5e4244466b02405cc",
- "changelog": "整包更新 v0.26：全部内容内置，落后几版一次补齐。\n中景部队只显示图标没有小人，军事地图没有工厂；军事设施只在军事地图，图标随缩放变大并落在陆地；政务地图没有建筑工厂模型，每张地图只显示自己的内容；可以放得特别近，中景只有图标，详情特别近才显示；地图调亮了；建造造价降到真实水平；所有事件都写明具体邻国名字；飞机图标换粗糙版。\n安装修复：上一包安装失败的问题已修好，重新更新即可。\n修复：开发者密码验证失败已修好；地图拖动缩放和运行流畅度优化，不再卡顿。",
- "hotpatchId": "20261223-guozhi-shell28",
+ "apkSize": 167087818,
+ "apkSha256": "7c3400bd697e55c8138032267ff6ff8506107a821f7023ba99bb98ebc728fa89",
+ "changelog": "整包更新 v0.27：全部内容内置，落后几版一次补齐。\n打下敌国省份，版图就变大：占领的省份在地图上变成我国颜色斜纹，边境线跟着新版图走；和平会议割让省份后，边境永久移动，省份实色归我国。\n丢掉省份版图就缩小：敌军攻占我国边境省份时，地图上那块变敌国颜色斜纹，新闻写明丢了哪个省；白和恢复战前边界。\n敌军部队看得见：红色敌军图标就在前线正面抵抗，占领一省他们退到下一省继续打，还会派增援；敌军会发动反攻夺回被占省份，地图上红圈标出反攻目标，守不住省份会被夺回去。",
+ "hotpatchId": "20261223-guozhi-shell29",
  "hotpatchFiles": [],
- "hotpatchMinVersionCode": 3017,
+ "hotpatchMinVersionCode": 3018,
  "hotpatchNotes": ""
 }
