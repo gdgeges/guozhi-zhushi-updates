@@ -1,1 +1,21 @@
-{"apkMirrors": ["https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.14/guozhi-v0.14-3004.apk", "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.14/guozhi-v0.14-3004.apk", "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.14/guozhi-v0.14-3004.apk", "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.14/guozhi-v0.14-3004.apk", "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.14/guozhi-v0.14-3004.apk", "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.14/guozhi-v0.14-3004.apk"], "apkSha256": "9a371939c99afe4913b9fa46b8a6415f48a346bc95448e25c0ffbf7c0b53fcba", "apkSize": 138008515, "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.14/guozhi-v0.14-3004.apk", "buildId": "20261222-014-guozhi3004", "changelog": "整包更新 v0.14：全部内容内置，落后几版一次补齐。\n开发者模式解锁修复：输对密码中国全面解锁，与其他国家一样可选、可玩。\n中国卡去掉暂不可选，只留未知。\n选国家地图闪烁跳帧修复，拖动缩放更稳。", "hotpatchFiles": [], "hotpatchId": "", "hotpatchMinVersionCode": 3004, "hotpatchNotes": "", "versionCode": 3004, "versionName": "0.14"}
+{
+ "versionCode": 3016,
+ "versionName": "0.26",
+ "buildId": "20261223-026-guozhi3016",
+ "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3016.apk",
+ "apkMirrors": [
+  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3016.apk",
+  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3016.apk",
+  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3016.apk",
+  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3016.apk",
+  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3016.apk",
+  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.26/guozhi-v0.26-3016.apk"
+ ],
+ "apkSize": 154273361,
+ "apkSha256": "d155fc89d439f448d6c3b3e00bdd76c0a2584aea769b80f9573ce4688c0ed2e9",
+ "changelog": "整包更新 v0.26：全部内容内置，落后几版一次补齐。\n中景部队只显示图标没有小人，军事地图没有工厂；军事设施只在军事地图，图标随缩放变大并落在陆地；政务地图没有建筑工厂模型，每张地图只显示自己的内容；可以放得特别近，中景只有图标，详情特别近才显示；地图调亮了；建造造价降到真实水平；所有事件都写明具体邻国名字；飞机图标换粗糙版。",
+ "hotpatchId": "",
+ "hotpatchFiles": [],
+ "hotpatchMinVersionCode": 3016,
+ "hotpatchNotes": ""
+}
