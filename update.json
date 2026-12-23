@@ -1,21 +1,21 @@
 {
- "versionCode": 3022,
- "versionName": "0.31",
- "buildId": "20261223-031-guozhi3022",
- "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
+ "versionCode": 3023,
+ "versionName": "0.32",
+ "buildId": "20261223-032-guozhi3023",
+ "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
  "apkMirrors": [
-  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
-  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
-  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
-  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
-  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk",
-  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.31/guozhi-v0.31-3022.apk"
+  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
+  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
+  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
+  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
+  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
+  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk"
  ],
- "apkSize": 167116490,
- "apkSha256": "0d30a90f1d4ffefde1d5547c543c621d8d092dbae44a9bc5f03675c3bcf0edd6",
- "changelog": "整包更新 v0.31：全部内容内置，落后几版一次补齐。\n地图模式蓝按钮挪到左侧黄色标题处，点开向右展开选地图，黄色重复标题去掉；左侧开关归成一组加宽两列，不容易点错；右下角总览按钮去掉。地图下移一点全露，顶栏半透明。全部地图模式优化：切换不再卡，缩放不再白闪。部队在本国境内，模型只在极近显示，标记锚定不乱跳，移动平滑不瞬移。左侧导航按使用频率重排。各国AI之间会打仗、贸易、搞内政。密码防爆破加固。",
- "hotpatchId": "20261223-guozhi-shell33",
+ "apkSize": 167120586,
+ "apkSha256": "8b8b02ec4425b7982f7d7b25088026de71d359cbd782f47ac78c2714194a435b",
+ "changelog": "整包更新 v0.32：全部内容内置，落后几版一次补齐。\n地图模式抽屉挪到上方白色区域，第一行和蓝色按钮齐平。五常投票改真实：对方阵营的制裁谴责会被否决，没有战事硬提也难通过，要游说和峰会谈。删掉民生、情报、地形、人口地图，基建和建筑合并成基建建筑地图，只剩6种。开关组和作战指挥都能收起，不挡地图。军事地图默认只显示陆军，空军海军自己打开。地图继续优化卡顿。",
+ "hotpatchId": "20261223-guozhi-shell34",
  "hotpatchFiles": [],
- "hotpatchMinVersionCode": 3022,
+ "hotpatchMinVersionCode": 3023,
  "hotpatchNotes": ""
 }
