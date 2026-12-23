@@ -1,21 +1,21 @@
 {
- "versionCode": 3023,
- "versionName": "0.32",
- "buildId": "20261223-032-guozhi3023",
- "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
+ "versionCode": 3024,
+ "versionName": "0.33-测试1",
+ "buildId": "20261223-033-guozhi3024",
+ "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
  "apkMirrors": [
-  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
-  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
-  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
-  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
-  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk",
-  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.32/guozhi-v0.32-3023.apk"
+  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
+  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
+  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
+  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
+  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
+  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk"
  ],
- "apkSize": 167120586,
- "apkSha256": "8b8b02ec4425b7982f7d7b25088026de71d359cbd782f47ac78c2714194a435b",
- "changelog": "整包更新 v0.32：全部内容内置，落后几版一次补齐。\n地图模式抽屉挪到上方白色区域，第一行和蓝色按钮齐平。五常投票改真实：对方阵营的制裁谴责会被否决，没有战事硬提也难通过，要游说和峰会谈。删掉民生、情报、地形、人口地图，基建和建筑合并成基建建筑地图，只剩6种。开关组和作战指挥都能收起，不挡地图。军事地图默认只显示陆军，空军海军自己打开。地图继续优化卡顿。",
- "hotpatchId": "20261223-guozhi-shell34",
+ "apkSize": 167157450,
+ "apkSha256": "b0abeb43588b2adb1d6903a5925d9f13ec9da60adad4adb58b7e74aa4b5b8f3b",
+ "changelog": "整包更新 v0.33-测试1：全部内容内置，落后几版一次补齐。\n更新弹窗做大，版本对比一行、更新内容逐条列，按钮下加联系开发者邮箱。\n中国解锁后关游戏重开保持解锁，手动再输密码才锁定。\n加载名言加到67条，各国二战名将都有。\n地图「显示」按钮与模式按钮对齐。\n外交地图标签回本国，绿虚线去除，按关系上色，图例敌对到友好。\n全195国标签锚点修正。\n切图缩放性能优化。",
+ "hotpatchId": "20261223-guozhi-shell35",
  "hotpatchFiles": [],
- "hotpatchMinVersionCode": 3023,
+ "hotpatchMinVersionCode": 3024,
  "hotpatchNotes": ""
 }
