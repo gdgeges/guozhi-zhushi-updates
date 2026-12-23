@@ -1,21 +1,21 @@
 {
- "versionCode": 3024,
- "versionName": "0.33-测试1",
- "buildId": "20261223-033-guozhi3024",
- "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
+ "versionCode": 3025,
+ "versionName": "0.33-CES2",
+ "buildId": "20261223-033ces2-guozhi3025",
+ "apkUrl": "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-ces2/guozhi-v0.33-ces2-3025.apk",
  "apkMirrors": [
-  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
-  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
-  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
-  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
-  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk",
-  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-test1/guozhi-v0.33-test1-3024.apk"
+  "https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-ces2/guozhi-v0.33-ces2-3025.apk",
+  "https://gh-proxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-ces2/guozhi-v0.33-ces2-3025.apk",
+  "https://gh-proxy.org/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-ces2/guozhi-v0.33-ces2-3025.apk",
+  "https://ghproxy.io/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-ces2/guozhi-v0.33-ces2-3025.apk",
+  "https://ghproxy.xyz/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-ces2/guozhi-v0.33-ces2-3025.apk",
+  "https://ghproxy.com/https://github.com/gdgeges/guozhi-zhushi-updates/releases/download/v0.33-ces2/guozhi-v0.33-ces2-3025.apk"
  ],
- "apkSize": 167157450,
- "apkSha256": "b0abeb43588b2adb1d6903a5925d9f13ec9da60adad4adb58b7e74aa4b5b8f3b",
- "changelog": "整包更新 v0.33-测试1：全部内容内置，落后几版一次补齐。\n更新弹窗做大，版本对比一行、更新内容逐条列，按钮下加联系开发者邮箱。\n中国解锁后关游戏重开保持解锁，手动再输密码才锁定。\n加载名言加到67条，各国二战名将都有。\n地图「显示」按钮与模式按钮对齐。\n外交地图标签回本国，绿虚线去除，按关系上色，图例敌对到友好。\n全195国标签锚点修正。\n切图缩放性能优化。",
+ "apkSize": 167161546,
+ "apkSha256": "32a1350a0740b4454417c07a9f2ff346c14c589264b3b98eda97f56e2dad97c7",
+ "changelog": "整包更新 v0.33-CES2：全部内容内置，落后几版一次补齐。\n修复页面下滑后自动跳回第一条（所有可滚动页面保持滚动位置）。",
  "hotpatchId": "20261223-guozhi-shell35",
  "hotpatchFiles": [],
- "hotpatchMinVersionCode": 3024,
+ "hotpatchMinVersionCode": 3025,
  "hotpatchNotes": ""
 }
